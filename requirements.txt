@@ -1,0 +1,7 @@
+fastapi
+uvicorn[standard]
+# Opcional para desarrollo y pruebas
+pytest
+python-dotenv
+# Para pruebas de endpoints
+httpx
